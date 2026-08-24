@@ -61,13 +61,31 @@
         ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
-        /* Print Specific Styles for Generating HD Poster */
+        /* Optimized Print & A3 Poster Export Styles */
         @media print {
+            @page {
+                size: A3 landscape;
+                margin: 8mm;
+            }
             .no-print { display: none !important; }
-            body { background: white !important; color: black !important; font-size: 11pt; }
-            .poster-container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; shadow: none !important; }
+            body { 
+                background: white !important; 
+                color: black !important; 
+                font-size: 10pt;
+                width: 100% !important;
+            }
+            .poster-container { 
+                max-width: 100% !important; 
+                padding: 0 !important; 
+                margin: 0 !important; 
+                box-shadow: none !important; 
+            }
             .card-break { page-break-inside: avoid; }
-            .print-grid { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; gap: 1rem !important; }
+            .print-grid { 
+                display: grid !important; 
+                grid-template-columns: repeat(3, 1fr) !important; 
+                gap: 0.75rem !important; 
+            }
             .dark { background-color: white !important; color: black !important; }
             * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
         }
@@ -96,7 +114,7 @@
                 </button>
                 <button onclick="window.print()" class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-fushan-600 hover:bg-fushan-700 text-white font-medium text-sm shadow transition">
                     <i class="fa-solid fa-print"></i>
-                    <span class="hidden sm:inline">列印 / 存為PDF海報</span>
+                    <span class="hidden sm:inline">列印 / 輸出 A3 海報 (PDF)</span>
                 </button>
             </div>
         </div>
@@ -120,10 +138,10 @@
                         高雄市立福山國民中學
                     </h1>
                     <p class="text-xl sm:text-2xl font-bold text-sky-200">
-                        115 學年度第一學期 行事曆海報 <span class="text-sm font-normal bg-sky-500/30 px-2 py-0.5 rounded ml-2">學生版</span>
+                        115 學年度第一學期 行事曆海報 <span class="text-sm font-normal bg-sky-500/30 px-2 py-0.5 rounded ml-2">A3 視訊 / 輸出海報版</span>
                     </p>
                     <p class="mt-3 text-sm text-sky-100/80 max-w-2xl leading-relaxed">
-                        本學期重要行事、三次段考、畢業旅行、校慶運動會及每週主題中心德目彙整海報。請隨時留意各項測驗與活動時間！
+                        本學期重要行事、三次段考、畢業旅行、校慶運動會及每週主題中心德目彙整海報。已設有 A3 橫向最佳列印排版規格。
                     </p>
                 </div>
 
